@@ -46,4 +46,4 @@ int main(int argc, char* argv[]) {
 
 	printf("\nAll users dequeued. Queue is now empty.\n");
 	return EXIT_SUCCESS;
-}
+}  
